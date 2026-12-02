@@ -3,7 +3,7 @@
 Họ tên: Trần Hoàng Duy
 Mã sinh viên: PTIT-HCM-047
 Lớp: CNTT1
-Repository: https://github.com/thduy190426/HCM_K24_Lop01_DB_BE_DanhGiaNangLuc
+Repository: https://github.com/thduy190426/HCM_K24_Lop01_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
